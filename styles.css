@@ -1,1 +1,29 @@
 /*  your css code here. If applicable */
+body {
+    background: linear-gradient(to right, #8e44ad, #9b59b6);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    font-family: Arial, sans-serif;
+}
+
+#buttons {
+    display: flex;
+    gap: 15px;
+}
+
+.btn,
+.stop {
+    padding: 10px 20px;
+    border: none;
+    background-color: #5e3370;
+    color: white;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.btn:hover,
+.stop:hover {
+    background-color: #6f4e8c;
+}
